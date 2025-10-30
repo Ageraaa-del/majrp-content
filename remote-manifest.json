@@ -1,0 +1,10 @@
+{
+  "newsUrl": "https://raw.githubusercontent.com/Ageraa-del/majrp-content/main/news.json",
+  "mods": {
+    "version": "1.0.0",
+    "clean": true,
+    "files": [
+      { "name": "modA.jar", "url": "https://example.com/modA.jar", "sha256": "..." }
+    ]
+  }
+}
