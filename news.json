@@ -1,0 +1,8 @@
+{
+  "news": [
+    { "type": "announcement", "title": "Старт сезона!", "date": "2025-10-30", "content": "Открытие и первый ивент." }
+  ],
+  "roadmap": [
+    { "version": "1.1", "status": "planned", "eta": "Ноябрь 2025", "features": ["Battle pass", "Новые квесты"] }
+  ]
+}
