@@ -4,7 +4,7 @@
     "version": "1.0.0",
     "clean": true,
     "files": [
-      { "name": "modA.jar", "url": "https://example.com/modA.jar", "sha256": "..." }
+      { "name": "modA.jar", "url": "https://github.com/Ageraaa-del/majrp-content/releases/download/mods-1.0.0/eyemod-3.0.0-1.20.1.jar", "sha256": "..." }
     ]
   }
 }
